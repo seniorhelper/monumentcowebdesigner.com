@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Thank You | Monument CO Web Designer</title>
   <meta name="robots" content="noindex, nofollow" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
   <style>
@@ -13,16 +12,23 @@
     body{font-family:'Barlow',sans-serif;background:#111;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;}
     .checkmark{font-size:72px;margin-bottom:20px;}
     h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(32px,6vw,56px);font-weight:900;color:#fff;margin-bottom:12px;line-height:1.05;}
-    h1 em{color:#e8212a;font-style:normal;}
+    h1 em{color:#d41c25;font-style:normal;}
     p{font-size:clamp(15px,2.5vw,18px);color:#aaa;max-width:520px;margin-bottom:28px;line-height:1.7;}
     .phone-link{font-family:'Barlow Condensed',sans-serif;font-size:clamp(22px,4vw,36px);font-weight:900;color:#f0a500;text-decoration:none;display:block;margin-bottom:28px;}
-    .back-btn{display:inline-block;background:#e8212a;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:18px;padding:14px 32px;text-decoration:none;letter-spacing:0.5px;text-transform:uppercase;}
+    .back-btn{display:inline-block;background:#d41c25;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:18px;padding:14px 32px;text-decoration:none;letter-spacing:0.5px;text-transform:uppercase;}
     .back-btn:hover{background:#b81920;}
   </style>
 <!-- GA4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ERH629FTEL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ERH629FTEL');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <div class="checkmark">✅</div>
@@ -30,5 +36,6 @@
   <p>Thank you for reaching out. A real member of our team will contact you within 1 business day — usually much sooner. In the meantime, feel free to call us directly.</p>
   <a href="tel:18004818638" class="phone-link">📞 1-800-481-8638</a>
   <a href="/" class="back-btn">← Back to Home</a>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </body>
 </html>
